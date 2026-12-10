@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://pagarajohn8-del.github.io/jas-print-it-website/sitemap.xml

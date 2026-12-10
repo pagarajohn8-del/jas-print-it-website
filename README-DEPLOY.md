@@ -17,11 +17,11 @@ Keep all of these together, or photos and icons will not show.
 3. **GitHub Pages:** upload the folder to a repository, then turn on Pages in the repository settings.
 
 ## After you have the live address (do these once)
-1. In `index.html`, replace `YOUR-DOMAIN` (2 places, in the og:url and og:image lines) with the real address, for example `jasprintit.com`. Until then, Facebook will not show the sharing photo.
+1. DONE 2026-12-10: the live address is https://pagarajohn8-del.github.io/jas-print-it-website/ and it is set in the og:url, og:image, canonical, schema, sitemap.xml and robots.txt. If a custom domain is added later, replace that address in all of those places.
 2. Put the website link on the Google Business Profile and the Facebook page.
 3. Add the site to Google Search Console and submit it.
 4. Test the sharing preview in the Facebook Sharing Debugger.
-5. Add a `sitemap.xml` and a `canonical` link once the address is final.
+5. DONE: `sitemap.xml` and `canonical` added.
 6. The Google map in the contact section uses the exact location (Plus Code 2GGF+VG Magallanes, Agusan del Norte). It shows blank inside the Claude preview but works on the live site. Check the pin once deployed.
 
 ## Still to add when confirmed
