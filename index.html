@@ -20,7 +20,6 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<!-- LOCAL BUSINESS MARKUP: add opening days/hours here once the open days are confirmed -->
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": "LocalBusiness",
@@ -37,6 +36,11 @@
  },
  "sameAs": [
   "https://www.facebook.com/profile.php?id=61581080378839"
+ ],
+ "openingHoursSpecification": [
+  {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "13:00", "closes": "18:00"},
+  {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "08:00", "closes": "18:00"},
+  {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "17:00"}
  ],
  "hasOfferCatalog": {
   "@type": "OfferCatalog",
@@ -470,7 +474,7 @@ input,textarea{cursor:text}
         <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
           <div><b>Location</b><small><a href="https://www.google.com/maps/search/?api=1&amp;query=2GGF%2BVG%20Magallanes%2C%20Agusan%20del%20Norte" target="_blank" rel="noopener">Purok 2, Brgy. Buhang, Magallanes, Agusan del Norte</a></small></div></li>
         <li><span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-          <div><b>Opening hours</b><small>Opens 8:00 am, closes 6:00 pm</small></div></li>
+          <div><b>Opening hours</b><small>Mon–Tue: 8:00 am – 6:00 pm<br>Wed–Sat: 8:00 am – 5:00 pm<br>Sun: 1:00 pm – 6:00 pm</small></div></li>
       </ul>
     </div>
 
